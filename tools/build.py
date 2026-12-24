@@ -14,7 +14,7 @@ for name, top in [("seognosis.zip", "seognosis/"), ("seognosis-gemini.zip", "")]
             z.writestr(i, f.read_bytes())
 P = R / "plugins/seognosis"
 with zipfile.ZipFile(D / "seognosis-plugin.zip", "w", zipfile.ZIP_DEFLATED) as z:
-    for f in [P / ".claude-plugin/plugin.json", P / "README.md"] + files:
+    for f in [P / ".claude-plugin/plugin.json", P / "README.md", P / "LICENSE"] + files:
         i = zipfile.ZipInfo(str(f.relative_to(P)), (2026, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; i.external_attr = 0o644 << 16
         z.writestr(i, f.read_bytes())
 out = ["SEOGNOSIS: INSTRUCTIONS FOR AN AI ASSISTANT\n\nThe person who gave you this file wants you to check their website. Follow the instructions below. "
