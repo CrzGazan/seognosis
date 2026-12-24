@@ -1,0 +1,12 @@
+{
+  "name": "seognosis",
+  "description": "Seognosis: free SEO + GEO check for any website.",
+  "owner": { "name": "Ashot S." },
+  "plugins": [
+    {
+      "name": "seognosis",
+      "source": "./plugins/seognosis",
+      "description": "Free SEO + GEO check for any website, page by page, inside your own AI."
+    }
+  ]
+}

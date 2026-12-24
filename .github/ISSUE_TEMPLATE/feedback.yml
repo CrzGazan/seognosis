@@ -1,0 +1,32 @@
+name: Feedback on a check
+description: Tell us how the check of your website went
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Do not post passwords, private pages or exports from Search Console.
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Which AI did you use?
+      options: [Claude app, Claude Code, ChatGPT, Gemini, Other]
+    validations: { required: true }
+  - type: input
+    id: site
+    attributes:
+      label: Website that you checked (optional)
+  - type: input
+    id: pages
+    attributes:
+      label: How many pages did the report cover?
+      placeholder: "for example 25 of 60"
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What was wrong or missing in the report?
+    validations: { required: true }
+  - type: textarea
+    id: good
+    attributes:
+      label: What was useful?

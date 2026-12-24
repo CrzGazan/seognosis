@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /blog/
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://larkfield-preview.example/sitemap.xml
