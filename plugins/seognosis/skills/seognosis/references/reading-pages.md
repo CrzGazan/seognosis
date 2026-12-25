@@ -22,7 +22,7 @@ window.seoRead = async (urls, textFrom = 0) => {
       const imgs = all('img');
       const out = {
         url: u, status: r.status, endsAt: r.redirected ? seoClean(r.url) : null, type: (r.headers.get('content-type') || '').split(';')[0],
-        xRobots: r.headers.get('x-robots-tag'), kb: Math.round(html.length / 1024),
+        xRobots: r.headers.get('x-robots-tag'), kb: Math.round(new TextEncoder().encode(html).length / 1000),
         lang: d.documentElement.getAttribute('lang'), title: one('head title'),
         description: one('meta[name="description" i]', 'content'), robots: one('meta[name="robots" i]', 'content'),
         canonical: one('link[rel="canonical" i]', 'href'), viewport: !!one('meta[name="viewport" i]', 'content'),
@@ -101,6 +101,7 @@ How to use the result:
 - `wordsOnPage`, `wordsInMain` and `text` come from the code the server sends, before JavaScript runs. Compare them with what the open page shows. A big difference means that the page depends on JavaScript. Then open that page in the browser to read its real text and see its links and buttons.
 - `text` is the main part of the page, or the whole page without the menu if no main part is marked. It shows 900 characters. Before you judge or rewrite the text of a page, read all of it.
 - `text` also holds hidden text, and `hiddenText` shows some of it. Menus and pop-ups are often hidden for good reasons. Text that is hidden to fool search engines or AI tools is a Problem.
+- `kb` is the size of the page code before compression. Google stops at 2,000 (2 MB).
 - `endsAt` shows only the last address of a redirect, not each step. Then all other values belong to that last page, not to the address you asked for.
 - Parts of an address after `?` are left out, because some tools refuse such answers.
 - `error` can mean that the site blocks this method. Use method B or C for those pages. It is not a finding.

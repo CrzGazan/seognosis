@@ -29,7 +29,11 @@ The canonical tag says which address is the main one.
 
 ## Speed and phones
 - One visit cannot show the speed that Google measures. Use PageSpeed Insights (pagespeed.web.dev) if you can open it. If not, put it on the "Check this yourself" list.
-- What you can see: page code over about 500 KB, images over about 500 KB, dozens of scripts, a slow first answer. Give these as a Warning with the number you saw.
+- **Size of the page code.** Googlebot reads only the first 2 MB of a page, counted before compression. The rest is cut off.
+  - Over 2 MB: Problem. If the page builds itself from data at the end of the code, the cut can break the whole page, even if all text comes earlier. Do not write that nothing is lost.
+  - 1.5 to 2 MB: Warning for that page.
+  - Under 1.5 MB: no finding for the page. If many pages are over 500 KB, write one Idea for the whole site, with the number of pages and the cause. Common causes are drawings placed straight in the code and page data that is sent twice.
+- Images over about 500 KB, dozens of scripts, a slow first answer: Warning with the number you saw. If the same thing is on many pages, write it once.
 - Missing `viewport` tag: Problem. Text too small or cut in a phone-sized window: Problem if you saw it.
 - Images without width and height, and content that jumps: Idea.
 

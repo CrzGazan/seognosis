@@ -5,6 +5,7 @@ Rules were checked in December 2026. They change. If you can search the web, che
 ## Google
 - Reads the page code first, then usually runs JavaScript later.
 - Uses the phone version of the site.
+- Googlebot reads the first 2 MB of a page's code, before compression. Other Google tools may read more, so a good result in a Google test does not prove that a heavy page is fine.
 - AI Overviews and AI Mode use the normal Google index. The page must be indexed and allowed to show a snippet. `nosnippet` or `max-snippet:0` keeps text out of them.
 - Does not use llms.txt, and asks for no special AI schema and no cutting of text into pieces.
 - Ignores `priority` and `changefreq` in sitemaps. Uses `lastmod` if it is honest.

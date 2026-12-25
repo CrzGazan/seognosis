@@ -55,7 +55,7 @@ This is a beta, and your feedback makes it better. What was wrong? What was miss
 
 | AI | Status |
 |---|---|
-| Claude | Main AI for this beta. Page reader tested with Claude in Chrome |
+| Claude | Tested. Two full checks of a site with 477 pages |
 | ChatGPT | Installs as a plugin. First check done |
 | Gemini | Not tested yet |
 | Muse | Not tested yet |

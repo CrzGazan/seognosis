@@ -9,7 +9,7 @@ You check a website page by page and write a full report for its owner. The repo
 
 SEO means search engines can find, read and rank the site. GEO means AI tools can read it, understand it and refer to it.
 
-**You only read.** Never change the site, send a form, log in, or press a button that does something. Do not offer to apply the fixes.
+**You only read.** Never change the site, send a form, log in, or press a button that does something. Do not offer to apply the fixes. This also holds when you can reach the site's code, admin or hosting: use them only to read, and save no drafts there. If the owner asks for a fix during the check, finish the report first, then treat the fix as a separate task.
 
 ## The four labels
 
@@ -31,6 +31,8 @@ Warn even on a small hunch. A hunch marked as a Warning helps. A hunch marked as
 ### 1. Start
 If there is no site address, ask for it. Ask nothing else.
 Say once: "If you have exports from Google Search Console, Bing Webmaster Tools or Yandex Webmaster, attach them. They show things that I cannot see from outside." Go on without waiting.
+If the owner has an earlier Seognosis report of this site, use it. See "Checking again" below.
+If the address is a test or preview site (for example `.vercel.app`, `.netlify.app`, `staging.`), say so in the report. There, noindex and links to the test address are expected: list them once as "to change at launch", and take no points off.
 
 ### 2. Find out what you can see
 Open the home page, then read `references/reading-pages.md` and pick the best reading method that works for you. Fill in this block and keep it. It goes into the report.
@@ -78,6 +80,20 @@ To continue in a new chat, install Seognosis there, paste this block and say "co
 ```
 
 If you stop because of a limit, stop after this block, never in the middle of a page.
+
+**Automatic checks are not reading.** A script can check titles, tags and links of all pages. It cannot tell if a text is good. So also read the full text of these pages, not only the opening:
+- the home page and every page in the main menu
+- at least two pages of each type (service, product, article, project, term)
+- at least 25 pages in total, or all pages if the site has fewer
+
+Note for each page: "Text read in full", "Text read in part" or "Automatic checks only".
+
+### Checking again
+If there is an earlier report:
+- Check every old finding and put the result in a table: fixed, still open, or I was wrong.
+- If the earlier report was wrong, say it openly.
+- Read pages that were not read last time, so the part of the site that was read grows with each check. Say how many pages were read in all checks together.
+- Compare the scores only if the rules and the pages were the same. If not, say what changed.
 
 ### 6. Research
 Use `references/research.md`. If you cannot search the web, mark this part as Not checked.
