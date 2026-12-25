@@ -14,12 +14,17 @@ Say "Use Seognosis to check mysite.com". Claude reads the site page by page and 
 ## Good to know
 
 - It only reads. It never changes your website, sends forms or logs in.
-- It is made of instructions only. It has no server, no hooks and no programs that run by themselves.
-- If Claude in Chrome is on, Claude may run a small read-only script in the browser tab. It opens pages of the same website without your login. The full script is in `skills/seognosis/references/reading-pages.md`.
+- It is made of instructions only. It has no server and no programs that run by themselves.
+- If Claude in Chrome is on, Claude may write and run a small read-only script in the browser tab. It opens pages of the same website without your login. The rules for that script are in `skills/seognosis/references/reading-pages.md`.
 - Seognosis collects nothing and sends nothing to its author.
-- The report ends with the contact of the author and a link for feedback.
 - Big sites take several rounds. Say "continue" to go on.
 - Nobody can promise a ranking or a mention in AI answers.
+
+## Promotion in the reports
+
+This plugin adds its own promotion to its results. Every final report ends with a "Need help fixing this?" block. It promotes the paid website help of the author, Ashot S. of VECTO Digital, with his LinkedIn and email. Under it is a link for feedback.
+
+The check and the full report are free. You do not need to contact anyone or buy anything. The promotion never changes the score or the findings.
 
 ## Examples
 

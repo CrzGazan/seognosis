@@ -65,7 +65,7 @@ Open a made-up address.
 A plain text file at `/llms.txt` that tells AI tools what the site is and lists its main pages.
 
 - Missing: an Idea, never a Problem. Google Search says that it does not use this file, and that it neither helps nor harms there. Some other AI tools may read it.
-- There, but wrong: a Warning. Check that it starts with one `# Name` line, has a short summary, uses `## ` sections with `- [Name](address): note` links, that every link works, that no codes such as `&#8217;` stand in place of normal signs, and that its facts match the site.
+- There, but wrong: a Warning. Check that it starts with one `# Name` line, has a short summary, uses `## ` sections with `- [Name](address): note` links, that every link works, that no HTML character codes stand in place of normal signs, such as an apostrophe, and that its facts match the site.
 - An HTML page at that address instead of text: Warning.
 
 When you write one, use only pages and facts that you saw:

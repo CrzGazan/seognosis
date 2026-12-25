@@ -76,7 +76,7 @@ Checked: <x> of <y> pages
 Done: <addresses>
 Left: <addresses, or the sitemap plus the last address checked>
 Seen on many pages: <repeated titles, templates with the same mistake>
-To continue in a new chat, install Seognosis there, paste this block and say "continue".
+To continue in a new chat with Seognosis, paste this block and say "continue".
 ```
 
 If you stop because of a limit, stop after this block, never in the middle of a page.
